@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Liasiña :3</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f172a, #1e1b4b);
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            overflow-y: auto;
+            padding: 20px 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            max-width: 320px;
+            max-height: 85vh;
+            overflow-y: auto;
+            transition: transform 0.3s ease;
+        }
+
+        /* Opcional: Barra de scroll sutil para la tarjeta */
+        .card::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .card::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #e2e8f0;
+        }
+
+        p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .btn {
+            margin-top: 1.5rem;
+            padding: 12px 24px;
+            background: linear-gradient(45deg, #6366f1, #a855f7);
+            border: none;
+            border-radius: 50px;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+            transition: all 0.2s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .hiden-message {
+            display: none;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h2>Girly...</h2>
+        <p>I didnt even know what to do or how, but i just wanted to do something for you :c</p>
+        <button class="btn" onclick="showMessage()">HEEEYYY Click here :3</button>
+
+        <div class="hiden-message" id="secret">
+            <p style="color: #f472b6; font-size: 1.1rem; font-weight: 500;">
+                Okaaii... its been a long long time without giving you a gift, notes, or letters, and i was feeling a
+                bit bad for it because i know how much you like them, so i decided to make this for you, i hope you like
+                it :3
+            </p>
+
+            <p style="color: #f472b6; font-size: 1.1rem; font-weight: 500;">
+                Firsly... i wanna say that im really proud of you, you are giving your best in everything you do, with
+                the study, your friends and still you have time for me and the things that you like, i know you can do
+                everything by yourself, but i like to be there, to see you growing, happy and doing what you love,
+                putting alot of effort to get the future you want, i love to be there helping you, supporting you and
+                being one of the persons that can make you feel better everytime you are gettin' tired or anxious about
+                everything, one of the persons that can help you to recharge your batteries.
+                (I LOVEEEE Being your emotional charger, pls never think you are annyoing for it, its something i choose
+                to do, and i love it as the same way i love you)
+            </p>
+
+            <p style="color: #f472b6; font-size: 1.1rem; font-weight: 500;">
+                After all this time, i still cant believe how much we know eachother, how much we have been through,
+                how much we have grown together, and how much we still have to go, i cant wait to see what the future
+                holds for us, i cant wait to see you grow even more, i cant wait to see you happy, i cant wait to see
+                you
+                achieve all your dreams, i cant wait to see you be the amazing girlyy you are meant to be. ❤️
+            </p>
+
+            <p style="color: #f472b6; font-size: 1.1rem; font-weight: 500;">
+                sé que muchas veces puedo ser un poco intenso, celoso, o aveces hasta molesto, pero mi meta actual es
+                lograr hacer que te sientas tu misma, y que sea incluso más intenso mientras estés conmigo, que no
+                tengas miedo de nada, cubrir todos
+                tus traumas, estar para ti, hacerte sentir querida, quiero saber todo sobre ti, quiero amar ese lado que
+                tienes miedo de mostrar a los demás, quiero amar todo lo que no te gusta de ti, tus habitos,
+                imperfecciones, problemas, fallos, inquietudes, eliminar de raíz todos esos malos pensamientos y
+                ayudarte a ser la mujer que quieres ser algún día
+                ultimamente no entiendo el porqué, pero siento que no tengo ningún miedo de mostrarte, decirte o
+                enseñarte
+                algo, no me da verguenza, no me da miedo, ni tampoco me siento incomodo mientras sea contigo
+                y eso me gusta, me encanta sentirme asi, pero aún asi, quiero seguir dando lo mejor de mi, hasta la
+                ultima gota de mi esfuerzo para que tu te sientas asi también, deseo con mi alma que algún día pierdas
+                el miedo de decirme todo lo que pasa en tu mente, por muy tristes, vergonzoso o raro que sean tus
+                pensamientos, quiero ser participe de todo eso, quiero que tu también pierdas todo el miedo y la
+                incomodidad, que te sientas segura, comoda, y libre de ser tu misma conmigo.
+            </p>
+
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            const msg = document.getElementById("secret");
+            const btn = document.querySelector(".btn");
+
+            msg.style.display = "block";
+            btn.style.display = "none";
+        }
+    </script>
+</body>
+
+</html>
